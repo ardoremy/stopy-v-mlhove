@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stopy v Mlhově</title>
+<link rel="stylesheet" href="style.css">
+<header>
+  <h1><svg viewBox="0 0 42 42"><circle cx="17" cy="17" r="13"/><path d="M27 27L39 39M11 17Q11 11 17 11"/></svg>Stopy v Mlhově</h1>
+  <button id="help">? &nbsp; Jak hrát</button>
+</header>
+<main>
+ <section id="map">
+  <svg id="city" xmlns="http://www.w3.org/2000/svg" aria-label="Mapa Mlhova"></svg>
+  <div id="zoom"><button title="Přiblížit">+</button><button title="Oddálit">−</button><button title="Celá mapa">⛶</button></div>
+  <nav aria-label="Čas na mapě"><span>◷</span><button>16:00</button><button>17:00</button><button>18:00</button></nav>
+ </section>
+ <aside>
+  <label for="cases">VYŠETŘOVACÍ SPIS</label>
+  <select id="cases"><option>01 · Zmizelé housle</option><option>02 · Vražda u řeky</option></select>
+  <article>
+   <div id="progress"></div>
+   <div id="portrait"></div>
+   <h2></h2>
+   <p id="story"></p>
+   <strong id="question"></strong>
+   <p id="message" aria-live="polite"></p>
+   <button id="action"></button>
+  </article>
+ </aside>
+</main>
+<dialog>
+ <h2>Jak hrát</h2>
+ <p>Vyber případ a přečti si otázku. Dole přepínej čas a sleduj, co se ve městě změnilo. Klikni přímo na hledanou postavu nebo věc.</p>
+ <p>Mapu posuneš tažením a přiblížíš kolečkem nebo tlačítkem +. Tlačítko ⛶ ukáže celé město. Když se zasekneš, použij nápovědu.</p>
+ <button onclick="this.parentElement.close()">Jdu pátrat</button>
+</dialog>
+<script src="city.js"></script>
+<script src="game.js"></script>
+</html>
